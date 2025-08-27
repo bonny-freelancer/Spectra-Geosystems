@@ -1,0 +1,2657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spectra Geosystems | Professional Land Surveying</title>
+  <!-- Favicon -->
+<link rel="icon" href="https://spectrageosystems.netlify.app/favicon.png" type="image/png">
+
+<!-- JSON-LD structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Spectra Geosystems",
+  "url": "https://spectrageosystems.netlify.app",
+  "logo": "https://spectrageosystems.netlify.app/favicon.png",
+  "description": "Accurate geospatial solutions for construction, development, and land management projects across Kenya and East Africa.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Flamingo Towers, off Mara Road Upperhill",
+    "addressLocality": "Nairobi",
+    "addressCountry": "Kenya"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+254-710-649981",
+    "contactType": "Customer service"
+  }
+}
+</script>
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://spectrageosystems.netlify.app/">
+<meta property="og:title" content="Spectra Geosystems | Professional Land Surveying">
+<meta property="og:description" content="Accurate geospatial solutions for construction, development, and land management projects across Kenya and East Africa.">
+<meta property="og:image" content="https://spectrageosystems.netlify.app/favicon.png">
+
+<!-- Twitter -->
+<meta property="twitter:card" content="summary_large_image">
+<meta property="twitter:url" content="https://spectrageosystems.netlify.app/">
+<meta property="twitter:title" content="Spectra Geosystems | Professional Land Surveying">
+<meta property="twitter:description" content="Accurate geospatial solutions for construction, development, and land management projects across Kenya and East Africa.">
+<meta property="twitter:image" content="https://spectrageosystems.netlify.app/favicon.png">
+
+<!-- Additional SEO meta tags -->
+<meta name="description" content="Accurate geospatial solutions for construction, development, and land management projects across Kenya and East Africa.">
+<meta name="keywords" content="land surveying, geospatial solutions, Kenya surveyors, construction surveying, topographic survey, engineering survey">
+<meta name="author" content="Spectra Geosystems">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #2B677A;
+      --primary-light: #5D9DB3;
+      --primary-dark: #1A4D5E;
+      --secondary: #FFA500;
+      --accent: #E2C47C;
+      --dark: #0A2463;
+      --light: #F7F7FF;
+      --text: #333333;
+      --success: #4CAF50;
+      --error: #F44336;
+    }
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Montserrat', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    
+    body {
+      background-color: var(--light);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    main {
+      flex: 1;
+    }
+    .services, .projects, .team, .blogs, .trainings, .careers, .contact {
+  padding: 6rem 0;
+}
+/* Footer Styles */
+footer {
+  background: var(--primary-dark);
+  color: white;
+  padding: 0.75rem 0; /* Reduced from 1.5rem */
+  font-size: 0.9rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem; /* Reduced from 2rem */
+  margin-bottom: 0.5rem; /* Reduced from 1rem */
+}
+
+.footer-col h4 {
+  color: var(--accent);
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.footer-col p {
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.footer-col a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-col a:hover {
+  color: var(--accent);
+}
+
+.copyright {
+  padding-top: 0.5rem; /* Reduced from 1rem */
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+    /* Page Navigation Styles */
+    .page-section {
+      display: none;
+    }
+
+    .page-section.active {
+      display: block;
+    }
+    
+    header {
+  background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+  color: white;
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: none; /* Removed the shadow that was creating the white line */
+  height: 160px;
+  margin-bottom: 0px; /* Added to pull the hero section up slightly */
+}
+    
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: relative;
+    }
+    
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+    
+    .logo img {
+      height: 120px;
+      width: auto;
+      transition: transform 0.3s ease;
+      background-color: white;
+      padding: 10px;
+      border-radius: 5px;
+    }
+    
+    .careers-description {
+      font-size: 1.2rem;
+      line-height: 1.8;
+      margin: 2rem 0;
+    }
+    
+    .logo-text {
+      text-align: center;
+      line-height: 1.2;
+    }
+    
+    .logo-text h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: white;
+      letter-spacing: 1px;
+      margin-bottom: 0.3rem;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+      text-transform: uppercase;
+    }
+    
+    .logo-text .subtitle {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--accent);
+      letter-spacing: 1.5px;
+      display: block;
+      margin-top: -5px;
+    }
+    
+    nav {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 8px 15px;
+      border-radius: 4px;
+      transition: all 0.3s ease;
+      font-family: 'Montserrat', sans-serif;
+      background-color: var(--secondary);
+      font-size: 0.9rem;
+    }
+
+    nav a:hover, nav a.active {
+      background-color: #e69500;
+      transform: translateY(-2px);
+      box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+    }
+    
+    .hero {
+  background: 
+    linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.20)),
+    url('images/drone.jpg') center/cover no-repeat;
+  min-height: calc(120vh - 160px);
+  display: flex;
+  align-items: center;
+  position: relative;
+  background-size: cover;
+  background-attachment: fixed;
+  filter: brightness(0.95) contrast(1.05);
+  animation: fadeIn 1.5s ease-out;
+  margin: 0;
+  padding: 0;
+  margin-top: -1px; /* Added to eliminate any potential gap */
+}
+
+    @keyframes fadeIn {
+      from { opacity: 0.8; }
+      to { opacity: 1; }
+    }
+    
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      color: white;
+      max-width: 700px;
+      padding: 0 20px;
+    }
+    
+    .hero h2 {
+      font-size: 3.5rem;
+      margin-bottom: 1.5rem;
+      line-height: 1.2;
+    }
+    
+    .hero p {
+      margin-bottom: 2.5rem;
+      font-size: 1.3rem;
+    }
+    
+    .btn {
+      display: inline-block;
+      padding: 15px 30px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: all 0.3s ease;
+      margin-right: 20px;
+      font-size: 1.1rem;
+      border: none;
+      cursor: pointer;
+    }
+    
+    .btn-primary {
+      background: var(--secondary);
+      color: white;
+      box-shadow: 0 4px 10px rgba(198, 160, 128, 0.4);
+      border: 2px solid var(--secondary);
+    }
+
+    .btn-primary:hover {
+      background: #e69500;
+      border-color: #e69500;
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(198, 160, 128, 0.6);
+    }
+    
+    .btn-outline {
+      border: 3px solid white;
+      color: white;
+      background: transparent;
+    }
+    
+    .btn-outline:hover {
+      background: white;
+      color: var(--primary);
+      transform: translateY(-5px);
+    }
+    
+    section {
+      padding: 0;
+    }
+    
+    .section-title {
+      text-align: center;
+      margin-bottom: 5rem;
+    }
+    
+    .section-title h2 {
+      display: inline-block;
+      font-size: 2.8rem;
+      color: var(--dark);
+      position: relative;
+      padding-bottom: 15px;
+    }
+    
+    .section-title h2::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 150px;
+      height: 5px;
+      background: linear-gradient(to right, var(--primary), var(--accent));
+      border-radius: 3px;
+    }
+    
+    /* Services Section */
+    .services-grid, .projects-grid, .blog-grid, .trainings-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 3rem;
+    }
+    
+    .service-card, .project-card, .blog-card, .training-card {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+    }
+    
+    .service-card {
+      border: 3px solid transparent;
+    }
+    
+    .service-card:hover, .project-card:hover, .blog-card:hover, .training-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    }
+    
+    .service-card:hover {
+      transform: translateY(-15px);
+      border-color: var(--secondary);
+    }
+    
+.service-img, .project-img {
+  height: 350px; /* Increased from 250px */
+  width: 100%;
+  object-fit: cover;
+  background-color: var(--primary-light);
+}
+    
+    .service-content, .project-content, .blog-content, .training-content {
+      padding: 2.5rem;
+    }
+    
+    .service-content h3, .project-content h3, .blog-content h3 {
+      color: var(--primary-dark);
+      margin-bottom: 1.5rem;
+      font-size: 1.6rem;
+      font-weight: 700;
+    }
+/* Add this to your existing CSS */
+.service-content {
+  padding: 1.5rem !important; /* Reduced from 2.5rem */
+}
+
+.service-content h3 {
+  margin-bottom: 1rem !important; /* Reduced from 1.5rem */
+}
+
+.service-content p {
+  margin-bottom: 1.5rem !important; /* Reduced from 2rem */
+}
+
+.service-details {
+  margin-top: -0.5rem;
+  margin-bottom: 1rem;
+}
+
+.service-details ul {
+  margin-bottom: 1rem;
+}
+
+.service-details li {
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.service-details ul {
+  margin-bottom: 1rem;
+}
+
+.service-details li {
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+    
+    .service-content p, .project-content p {
+      margin-bottom: 2rem;
+      color: var(--text);
+      font-size: 1.1rem;
+      line-height: 1.7;
+    }
+    
+    /* Team Section */
+    .team {
+      background: linear-gradient(135deg, var(--light), #ffffff);
+    }
+    
+    .team-container {
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    
+    .team-card {
+      background: white;
+      padding: 3rem;
+      border-radius: 15px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+      display: inline-block;
+      max-width: 600px;
+      margin-top: 2rem;
+    }
+    
+    .team-img {
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid var(--primary-light);
+      box-shadow: 0 10px 30px rgba(255,107,53,0.3);
+      margin: 0 auto 2rem;
+      background-color: var(--primary);
+    }
+    
+    .team-card h3 {
+      color: var(--dark);
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+    
+    .team-card .position {
+      color: var(--primary);
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      display: block;
+    }
+    
+    .team-card p {
+      margin-bottom: 2rem;
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+    
+    .social-links {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+    }
+    
+    .social-links a {
+      color: var(--primary);
+      font-size: 1.5rem;
+      transition: all 0.3s ease;
+    }
+    
+    .social-links a:hover {
+      color: var(--primary-dark);
+      transform: translateY(-5px);
+    }
+    
+    /* Blogs Section */
+    .blogs {
+      background-color: var(--light);
+    }
+    
+    .blog-card {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+    
+    .blog-img-container, .training-img-container {
+      height: 200px;
+      overflow: hidden;
+      position: relative;
+    }
+    
+    .training-img-container {
+      height: 250px;
+    }
+    
+    .blog-img, .training-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+      background-color: var(--primary-light);
+    }
+    
+    .blog-card:hover .blog-img, .training-card:hover .training-img {
+      transform: scale(1.05);
+    }
+    
+    .pdf-icon {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: var(--primary);
+      color: white;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+    }
+    
+    .blog-content {
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    
+    .blog-content h3 {
+      min-height: 60px;
+    }
+    
+    .blog-content .date {
+      color: var(--secondary);
+      font-size: 0.9rem;
+      margin-bottom: 1rem;
+      display: block;
+    }
+    
+    .blog-excerpt {
+      margin-bottom: 1.5rem;
+      flex-grow: 1;
+    }
+    
+    .blog-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+      margin-bottom: 15px;
+    }
+    
+    .blog-tag {
+      background: var(--primary-light);
+      color: white;
+      font-size: 0.75rem;
+      padding: 4px 10px;
+      border-radius: 20px;
+    }
+    
+    .blog-btn, .training-btn {
+      display: inline-block;
+      width: 100%;
+      text-align: center;
+      padding: 12px 20px;
+      background: var(--primary);
+      color: white;
+      text-decoration: none;
+      border-radius: 4px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      margin-top: auto;
+    }
+    
+    .blog-btn:hover, .training-btn:hover {
+      background: var(--primary-dark);
+      transform: translateY(-3px);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    .blog-img-container {
+  height: 200px;
+  overflow: hidden;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.blog-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.blog-card:hover .blog-img {
+  transform: scale(1.05);
+}
+
+#blog-viewer img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin: 15px 0;
+}
+
+#blog-viewer h2 {
+  color: var(--primary-dark);
+  margin-bottom: 1rem;
+}
+.blog-viewer img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin: 1rem 0;
+}
+
+.blog-viewer p {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.blog-viewer strong {
+  color: var(--primary-dark);
+}
+/* Blog Card Styles - Simplified */
+.blog-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.blog-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+.blog-img-container {
+  height: 200px;
+  overflow: hidden;
+  position: relative;
+}
+
+.blog-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.blog-card:hover .blog-img {
+  transform: scale(1.05);
+}
+
+.blog-content {
+  padding: 1.5rem;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.blog-content h3 {
+  color: var(--primary-dark);
+  margin-bottom: 0.8rem;
+  font-size: 1.4rem;
+  min-height: auto;
+}
+
+.blog-date {
+  color: var(--secondary);
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.blog-excerpt {
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+  flex-grow: 1;
+  /* Limit to 4 lines maximum */
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.blog-btn {
+  display: inline-block;
+  text-align: center;
+  padding: 10px 15px;
+  background: var(--primary);
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  margin-top: auto;
+}
+
+.blog-btn:hover {
+  background: var(--primary-dark);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.blog-full-content {
+  line-height: 1.7;
+  font-size: 1.1rem;
+  color: var(--text);
+}
+
+.blog-full-content h2, 
+.blog-full-content h3, 
+.blog-full-content h4 {
+  color: var(--primary-dark);
+  margin: 2rem 0 1rem 0;
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 0.5rem;
+}
+
+.blog-full-content p {
+  margin-bottom: 1.2rem;
+}
+
+.blog-full-content ul {
+  margin: 1rem 0 1.5rem 2rem;
+}
+
+.blog-full-content li {
+  margin-bottom: 0.7rem;
+}
+
+.blog-full-content strong {
+  color: var(--primary-dark);
+}
+/* Blog Viewer Styles */
+.blog-viewer {
+  grid-column: 1 / -1;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.blog-viewer h2 {
+  color: var(--primary-dark);
+  margin-bottom: 1.5rem;
+  font-size: 2.2rem;
+}
+
+.blog-viewer h3 {
+  color: var(--primary);
+  margin: 2rem 0 1rem 0;
+  font-size: 1.6rem;
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 0.5rem;
+}
+
+.blog-viewer p {
+  margin-bottom: 1.2rem;
+  line-height: 1.7;
+  font-size: 1.1rem;
+}
+
+.blog-viewer ul {
+  margin: 1rem 0 1.5rem 2rem;
+}
+
+.blog-viewer li {
+  margin-bottom: 0.7rem;
+  line-height: 1.5;
+}
+
+.blog-viewer strong {
+  color: var(--primary-dark);
+}
+
+.blog-viewer img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin: 1.5rem 0;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.blog-viewer .date {
+  color: var(--secondary);
+  font-style: italic;
+  margin-bottom: 2rem;
+  display: block;
+}
+
+    /* Trainings Section */
+    .trainings {
+      background: linear-gradient(135deg, var(--light), #ffffff);
+      padding: 6rem 0;
+    }
+    
+    .training-card {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+    
+    .countdown {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      background: var(--primary);
+      color: white;
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+    }
+    
+    .training-content {
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    
+    .training-meta {
+      display: flex;
+      justify-content: space-between;
+      margin: 1rem 0;
+      font-weight: 600;
+    }
+    
+    .price {
+      color: var(--primary);
+    }
+    
+    .expected-results h4 {
+      margin-bottom: 0.5rem;
+      color: var(--primary-dark);
+    }
+    
+    .expected-results ul {
+      margin: 0.5rem 0 1.5rem;
+      padding-left: 20px;
+    }
+    
+    .expected-results li {
+      margin-bottom: 0.3rem;
+      font-size: 0.95rem;
+    }
+    
+    /* Careers Section */
+    .careers {
+      background: linear-gradient(135deg, var(--light), #ffffff);
+      text-align: center;
+    }
+    
+    .careers-content {
+      max-width: 800px;
+      margin: 0 auto;
+      background: white;
+      padding: 4rem;
+      border-radius: 15px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+    }
+    
+    .careers-icon {
+      font-size: 4rem;
+      color: var(--primary);
+      margin-bottom: 2rem;
+    }
+    
+    .careers-content h3 {
+      font-size: 2rem;
+      color: var(--dark);
+      margin-bottom: 1.5rem;
+    }
+    
+    .careers-content p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      line-height: 1.8;
+    }
+    
+    /* Contact Section */
+    .contact {
+      background: var(--dark);
+      color: white;
+    }
+    
+    .contact .section-title h2 {
+      color: white;
+    }
+    
+    .contact-form {
+      max-width: 800px;
+      margin: 0 auto;
+      background: white;
+      padding: 3rem;
+      border-radius: 15px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+    }
+    
+    .form-group {
+      margin-bottom: 2rem;
+    }
+    
+    .form-group label {
+      display: block;
+      margin-bottom: 0.8rem;
+      font-weight: 600;
+      color: var(--dark);
+    }
+    
+    .form-control {
+      width: 100%;
+      padding: 15px;
+      border: 2px solid #ddd;
+      border-radius: 6px;
+      font-size: 1.1rem;
+    }
+    
+    textarea.form-control {
+      min-height: 200px;
+    }
+    
+    footer {
+      background: var(--dark);
+      color: white;
+      padding: 1rem 0;
+      font-size: 0.8rem;
+      height: auto;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .copyright {
+      padding-top: 0.5rem;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      font-size: 0.7rem;
+      margin-top: 0.5rem;
+    }
+    /* Hero section for all pages except home */
+.page-hero {
+  background: 
+    linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),
+    url('images/hero-1.jpg') center/cover no-repeat;
+  height: 40vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  background-size: cover;
+  background-attachment: fixed;
+ 
+  animation: fadeIn 1.5s ease-out;
+  margin: 0;
+  padding: 0;
+}
+
+.page-hero-content {
+  position: relative;
+  z-index: 1;
+  color: white;
+  text-align: center;
+  width: 100%;
+}
+
+.page-hero h2 {
+  font-size: 2.8rem;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.page-hero p {
+  margin-bottom: 1.5rem;
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+
+/* Responsive adjustments for page heroes */
+@media (max-width: 768px) {
+  .page-hero {
+    height: 30vh;
+    background-attachment: scroll;
+  }
+  
+  .page-hero h2 {
+    font-size: 2rem;
+  }
+  
+  .page-hero p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  nav a {
+    padding: 5px 10px;
+    font-size: 0.8rem;
+  }
+  
+  .logo img {
+    height: 60px;
+  }
+  
+  .logo-text h1 {
+    font-size: 1.5rem;
+  }
+}
+    
+    /* Projects Section */
+    .projects {
+      padding: 6rem 0;
+    }
+    
+    /* Alert styles */
+    .alert {
+      padding: 15px;
+      margin-bottom: 20px;
+      border-radius: 4px;
+    }
+    .alert-success {
+      background: #d4edda;
+      color: #155724;
+    }
+    .alert-error {
+      background: #f8d7da;
+      color: #721c24;
+    }
+    button:disabled {
+      opacity: 0.7;
+      cursor: not-allowed;
+    }
+    
+    /* Responsive */
+    @media (max-width: 992px) {
+      .hero h2 {
+        font-size: 3rem;
+      }
+      
+      .section-title h2 {
+        font-size: 2.5rem;
+      }
+    }
+    
+    @media (max-width: 992px) {
+  .navbar {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+  }
+  
+  .logo {
+    justify-content: flex-start;
+    text-align: left;
+    gap: 10px;
+  }
+  
+  /* Mobile menu button */
+  .menu-toggle {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    width: 30px;
+    height: 25px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    z-index: 1000;
+  }
+  
+  .menu-toggle span {
+    width: 100%;
+    height: 3px;
+    background-color: white;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+  }
+  
+  /* Mobile navigation styles */
+  nav {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 80%;
+    max-width: 300px;
+    height: 100vh;
+    background: var(--primary-dark);
+    flex-direction: column;
+    padding: 80px 20px 20px;
+    transition: right 0.3s ease;
+    z-index: 100;
+    box-shadow: -5px 0 15px rgba(0, 0, 0, 0.2);
+    gap: 0;
+    justify-content: flex-start;
+    overflow-y: auto;
+  }
+  
+  nav.active {
+    right: 0;
+  }
+  
+  nav a {
+    width: 100%;
+    text-align: left;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    font-size: 1rem;
+  }
+  .menu-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: space-around;
+  width: 30px;
+  height: 25px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  z-index: 1000;
+}
+
+.menu-toggle span {
+  width: 100%;
+  height: 3px;
+  background-color: white;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+@media (max-width: 992px) {
+  .menu-toggle {
+    display: flex;
+  }
+}
+  
+  /* Overlay when menu is open */
+  .overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 99;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+  }
+  
+  .overlay.active {
+    opacity: 1;
+    visibility: visible;
+  }
+  
+  .hero h2 {
+    font-size: 2.5rem;
+  }
+  
+  .btn {
+    display: block;
+    width: 100%;
+    margin-bottom: 1rem;
+    text-align: center;
+  }
+  
+  .team-card, .careers-content {
+    padding: 2rem;
+  }
+  
+  .form-row {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .footer-col {
+    text-align: center;
+  }
+  
+  .social-links {
+    justify-content: center;
+  }
+  
+  .hero {
+    min-height: calc(100vh - 100px);
+    margin-top: 60px;
+  }
+  
+  header {
+    height: auto;
+    padding: 15px 0;
+  }
+  
+  .logo img {
+    height: 60px;
+  }
+  
+  .logo-text h1 {
+    font-size: 1.5rem;
+  }
+  
+  .logo-text .subtitle {
+    font-size: 0.7rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo-text h1 {
+    font-size: 1.2rem;
+  }
+  
+  .logo-text .subtitle {
+    font-size: 0.6rem;
+  }
+  
+  .logo img {
+    height: 50px;
+  }
+  
+  nav a {
+    padding: 12px;
+    font-size: 0.9rem;
+  }
+}
+    
+    @media (max-width: 576px) {
+      .logo-text h1 {
+        font-size: 2rem;
+      }
+      
+      .hero h2 {
+        font-size: 2rem;
+      }
+      
+      .section-title h2 {
+        font-size: 2rem;
+      }
+      
+      .service-content, .blog-content, .project-content, .training-content {
+        padding: 1.5rem;
+      }
+      
+      nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+      }
+      
+      nav a {
+        padding: 6px 12px;
+        font-size: 0.85rem;
+      }
+      
+      .logo-text h1 {
+        font-size: 1.8rem;
+      }
+      
+      .logo-text .subtitle {
+        font-size: 0.8rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      nav a {
+        padding: 5px 10px;
+        font-size: 0.8rem;
+      }
+      
+      .logo img {
+        height: 60px;
+      }
+      
+      .logo-text h1 {
+        font-size: 1.5rem;
+      }
+      
+    }
+    /* Modal Styles - Add this to your existing CSS */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 10000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+  background-color: white;
+  margin: 5% auto;
+  padding: 0;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 600px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  position: relative;
+}
+
+.modal-header {
+  padding: 1.5rem;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.modal-header h3 {
+  margin: 0;
+  color: var(--primary-dark);
+}
+
+.close-modal {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #999;
+}
+
+.close-modal:hover {
+  color: var(--error);
+}
+
+.modal-body {
+  padding: 1.5rem;
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+.modal-footer {
+  padding: 1.5rem;
+  border-top: 1px solid #eee;
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+}
+
+.form-row {
+  display: flex;
+  gap: 1rem;
+}
+
+.form-row .form-group {
+  flex: 1;
+}
+
+.btn-secondary {
+  background: #6c757d;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-secondary:hover {
+  background: #5a6268;
+}
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container navbar">
+      <div class="logo">
+  <img src="images/logo.jpg" alt="Spectra Geosystems Logo" 
+       onerror="this.onerror=null; this.src='https://placehold.co/120x120/2B677A/white?text=SG+Logo'; this.style.backgroundColor='#2B677A'; this.style.padding='10px';">
+  <div class="logo-text">
+    <h1>SPECTRA GEOSYSTEMS</h1>
+    <span class="subtitle">Precision Land Surveying Solutions</span>
+  </div>
+</div>
+ <nav id="main-nav">
+  <a href="#home" class="nav-link active" data-page="home">Home</a>
+  <a href="#services" class="nav-link" data-page="services">Services</a>
+  <a href="#projects" class="nav-link" data-page="projects">Projects</a>
+  <a href="#team" class="nav-link" data-page="team">Team</a>
+  <a href="#blogs" class="nav-link" data-page="blogs">Blogs</a>
+  <a href="#trainings" class="nav-link" data-page="trainings">Trainings</a>
+  <a href="#careers" class="nav-link" data-page="careers">Careers</a>
+  <a href="#contact" class="nav-link" data-page="contact">Contact</a>
+</nav>
+<button class="menu-toggle" aria-label="Toggle navigation menu">
+  <span></span>
+  <span></span>
+  <span></span>
+</button>
+<div class="overlay"></div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="page-section active">
+    <div class="hero">
+      <div class="container hero-content">
+        <h2>Professional Land Surveying Services</h2>
+        <p>Accurate geospatial solutions for construction, development, and land management projects across Kenya and East Africa.</p>
+       <a href="#contact" class="btn btn-primary nav-link" data-page="contact">Get a Free Quote</a>
+<a href="#services" class="btn btn-outline nav-link" data-page="services">Our Services</a>
+              </div>
+      </div>
+    </div>
+  </section>
+  <!-- Services Section -->
+<section id="services" class="page-section">
+  <div class="page-hero">
+    <div class="container page-hero-content">
+      <h2>Our Professional Services</h2>
+      <p>Comprehensive geospatial solutions for all your land development needs</p>
+    </div>
+  </div>
+  
+  <div class="services">
+    <div class="container">
+      <div class="services-grid">
+        <!-- 1. Land Survey -->
+        <div class="service-card">
+          <img src="images/land-survey.jpg" class="service-img" alt="Land Survey">
+          <div class="service-content">
+            <h3>Land Survey</h3>
+            <p>Preparation of subdivision schemes, placing of exact boundary beacons for fixed and general boundaries and fast obtaining of titles/leases.</p>
+            <div class="service-details">
+              <ul>
+                <li>Preparation and approval of subdivision schemes/masterplans</li>
+                <li>Beacon placement</li>
+                <li>Beacon re-establishment</li>
+                <li>Survey report</li>
+                <li>Compilation of survey file</li>
+              </ul>
+            </div>
+            <button class="btn btn-primary" onclick="prefillService('land_survey')">Request Service</button>
+          </div>
+        </div>
+
+        <!-- 2. Conveyancing Services -->
+        <div class="service-card">
+          <img src="images/conveyancing.jpg" class="service-img" alt="Conveyancing Services">
+          <div class="service-content">
+            <h3>Conveyancing Services</h3>
+            <p>Legal documentation and transaction support for property transfers.</p>
+            <div class="service-details">
+              <ul>
+                <li>Title searches (green card and white card)</li>
+                <li>Title and lease transfers</li>
+                <li>Title conversion</li>
+                <li>Change of use/user</li>
+                <li>Land succession</li>
+                <li>Allotment/grant letters</li>
+                <li>Lodging a caution</li>
+              </ul>
+            </div>
+            <button class="btn btn-primary" onclick="prefillService('conveyancing')">Consult Now</button>
+          </div>
+        </div>
+
+        <!-- 3. Sectional Properties Survey -->
+        <div class="service-card">
+          <img src="images/sectional-properties.jpg" class="service-img" alt="Sectional Properties Survey">
+          <div class="service-content">
+            <h3>Sectional Properties Survey</h3>
+            <p>Specialized surveys for apartments, duplexes, warehouses and commercial complexes.</p>
+            <div class="service-details">
+              <ul>
+                <li>Unit boundary definition</li>
+                <li>Common area mapping</li>
+                <li>Enhance endorsement of sectional plans</li>
+                <li>Submission and approval of sectional file</li>
+                <li>Obtaining of new sectional titles</li>
+                <li>Sublease conversion to sectional titles</li>
+              </ul>
+            </div>
+            <button class="btn btn-primary" onclick="prefillService('sectional_properties')">Get service</button>
+          </div>
+        </div>
+
+        <!-- 4. Topographic Survey -->
+        <div class="service-card">
+          <img src="images/topographic-survey.jpg" class="service-img" alt="Topographic Survey">
+          <div class="service-content">
+            <h3>Topographic Survey</h3>
+            <p>Detailed terrain mapping for architects and engineers.</p>
+            <div class="service-details">
+              <ul>
+                <li>Establishment of Controls</li>
+                <li>Feature mapping</li>
+                <li>Contour mapping</li>
+                <li>Infrastructure design (roads, bridges, sewerlines, drainage)</li>
+              </ul>
+            </div>
+            <button class="btn btn-primary" onclick="prefillService('topographic_survey')">Request Survey</button>
+          </div>
+        </div>
+
+        <!-- 5. Site/Engineering Survey -->
+        <div class="service-card">
+         <img src="images/engineering-survey.jpg" class="service-img" alt="Site/Engineering Survey">
+          <div class="service-content">
+            <h3>Site/Engineering Survey</h3>
+            <p>Construction support from planning to as-built verification.</p>
+            <div class="service-details">
+              <ul>
+                <li>Setting out</li>
+                <li>Levelling</li>
+                <li>Cut and Fill volume calculations</li>
+                <li>Deformation monitoring</li>
+              </ul>
+            </div>
+            <button class="btn btn-primary" onclick="prefillService('engineering_survey')">Get Services</button>
+          </div>
+        </div>
+
+        <!-- 6. Equipment Hire -->
+        <div class="service-card">
+          <img src="images/equipment-hire.jpg" class="service-img" alt="Equipment Hire">
+          <div class="service-content">
+            <h3>Equipment Hire</h3>
+            <p>High-precision surveying tools with optional operators.</p>
+            <div class="service-details">
+              <ul>
+                <li>GNSS base and rovers</li>
+                <li>GNSS Cors</li>
+                <li>Manual and Robotic Total Stations</li>
+                <li>Automatic and Digital levels</li>
+                <li>Laser distance meters</li>
+              </ul>
+            </div>
+            <button class="btn btn-primary" onclick="prefillService('equipment_hire')">Check Availability</button>
+          </div>
+        </div>
+
+        <!-- 7. Hydrogeological Survey -->
+        <div class="service-card">
+          <img src="images/hydrogeological.jpg" class="service-img" alt="Hydrogeological Survey">
+          <div class="service-content">
+            <h3>Hydrogeological Survey</h3>
+            <p>Groundwater assessment for borehole drilling projects.</p>
+            <div class="service-details">
+              <ul>
+                <li>Location of precise borehole location</li>
+                <li>Aquifer mapping</li>
+                <li>Yield testing</li>
+                <li>Water quality analysis</li>
+              </ul>
+            </div>
+            <button class="btn btn-primary" onclick="prefillService('hydrogeological_survey')">Request service</button>
+          </div>
+        </div>
+
+        <!-- 8. Hydrographic Survey -->
+        <div class="service-card">
+          <img src="images/hydrographic.jpg" class="service-img" alt="Hydrographic Survey">
+          <div class="service-content">
+            <h3>Hydrographic Survey</h3>
+            <p>Underwater mapping for marine construction and dredging projects.</p>
+            <div class="service-details">
+              <ul>
+                <li>Bathymetric surveys</li>
+                <li>Submerged feature mapping</li>
+                <li>Sediment analysis</li>
+                <li>Dredging volume calculations</li>
+              </ul>
+            </div>
+            <button class="btn btn-primary" onclick="prefillService('hydrographic_survey')">Get Quote</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Projects Section -->
+<section id="projects" class="page-section">
+  <div class="page-hero">
+    <div class="container page-hero-content">
+      <h2>Our Recent Projects</h2>
+      <p>Explore our portfolio of completed surveying projects across East Africa</p>
+    </div>
+  </div>
+  
+  <div class="projects">
+    <div class="container">
+      <div class="projects-grid" id="projectsContainer">
+        <!-- Projects will be loaded dynamically from JavaScript -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Team Section -->
+<section id="team" class="page-section">
+  <div class="page-hero">
+    <div class="container page-hero-content">
+      <h2>Meet Our Team</h2>
+      <p>Our team of licensed surveyors and geospatial experts</p>
+    </div>
+  </div>
+  
+  <div class="team">
+    <div class="container">
+      <div class="team-container">
+        <div class="team-card">
+          <img src="images/bonface-koome.jpg" alt="Bonface Koome" class="team-img" onerror="this.style.backgroundColor='var(--primary-light)'">
+          <h3>Bonface Koome</h3>
+          <span class="position">Head Land and Engineering Surveyor</span>
+          <p>Professional surveyor well experienced in land management and geospatial solutions. Specializes in cadastral surveys, sectional properties surveys, and setting out works. Highly skilled in engineering surveys, land subdivision, and GIS applications. Bonface leads our team with expertise in modern surveying technologies and methodologies.</p>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/bonface-koome-856a91296" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+            <a href="mailto:bonfacekoome75@gmail.com"><i class="fas fa-envelope"></i></a>
+            <a href="tel:+254710649981"><i class="fas fa-phone"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Blogs Section -->
+<section id="blogs" class="page-section">
+  <div class="page-hero">
+    <div class="container page-hero-content">
+      <h2>Latest Articles & Resources</h2>
+      <p>Industry insights, technical guides, and company updates</p>
+    </div>
+  </div>
+  
+  <div class="blogs">
+    <div class="container">
+      <div class="blog-grid" id="blogsContainer">
+        <!-- Blog posts will be loaded dynamically from JavaScript -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Trainings Section -->
+<section id="trainings" class="page-section">
+  <div class="page-hero">
+    <div class="container page-hero-content">
+      <h2>Professional Training Programs</h2>
+      <p>Enhance your surveying skills with our certified courses</p>
+    </div>
+  </div>
+  
+  <div class="trainings">
+    <div class="container">
+      <div class="trainings-grid" id="trainingsContainer">
+        <!-- Training programs will be dynamically loaded here -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Careers Section -->
+<section id="careers" class="page-section">
+  <div class="page-hero">
+    <div class="container page-hero-content">
+      <h2>Career Opportunities</h2>
+      <p>Join our team of geospatial professionals</p>
+    </div>
+  </div>
+  
+  <div class="careers">
+    <div class="container">
+      <div class="careers-content">
+        <div class="careers-icon">
+          <i class="fas fa-briefcase"></i>
+        </div>
+        <p class="careers-description">We are currently not hiring, but you can send your resume and application stating your preferred position to bonfacekoome75@gmail.com</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="page-section">
+  <div class="page-hero">
+    <div class="container page-hero-content">
+      <h2>Contact Us</h2>
+      <p>Get in touch for inquiries or service requests</p>
+    </div>
+  </div>
+  
+  <div class="contact">
+    <div class="container">
+      <div class="contact-form">
+        <form id="contactForm" action="https://formspree.io/f/mdkdjedo" method="POST">
+          <div class="form-group">
+            <label for="name">Full Name *</label>
+            <input type="text" id="name" name="name" class="form-control" required>
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" class="form-control" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="phone">Phone Number *</label>
+              <input type="tel" id="phone" name="phone" class="form-control" required>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="service">Service Interested In</label>
+            <select id="service" name="service" class="form-control">
+              <option value="">Select a service</option>
+              <option value="land_survey">Land Survey</option>
+              <option value="conveyancing">Conveyancing Services</option>
+              <option value="sectional_properties">Sectional Properties Survey</option>
+              <option value="topographic_survey">Topographic Survey</option>
+              <option value="engineering_survey">Site/Engineering Survey</option>
+              <option value="equipment_hire">Equipment Hire</option>
+              <option value="hydrogeological_survey">Hydrogeological Survey</option>
+              <option value="hydrographic_survey">Hydrographic Survey</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="message">Your Message *</label>
+            <textarea id="message" name="message" class="form-control" required></textarea>
+          </div>
+          
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- Add Project Modal -->
+  <div class="modal" id="addProjectModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Add New Project</h3>
+        <button class="close-modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <form id="addProjectForm">
+          <div class="form-group">
+            <label for="projectTitle">Project Title</label>
+            <input type="text" id="projectTitle" class="form-control" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="projectLocation">Location</label>
+            <input type="text" id="projectLocation" class="form-control" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="projectClient">Client</label>
+            <input type="text" id="projectClient" class="form-control" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="projectYear">Year Completed</label>
+            <input type="number" id="projectYear" class="form-control" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="projectDescription">Description</label>
+            <textarea id="projectDescription" class="form-control" required></textarea>
+          </div>
+          
+          <div class="form-group">
+            <label for="projectImage">Image URL</label>
+            <input type="text" id="projectImage" class="form-control" required>
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary close-modal">Cancel</button>
+        <button class="btn btn-primary" id="addProjectSubmit">Add Project</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Add Team Member Modal -->
+  <div class="modal" id="addTeamMemberModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Add Team Member</h3>
+        <button class="close-modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <form id="addTeamMemberForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="memberName">Full Name</label>
+              <input type="text" id="memberName" class="form-control" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="memberPosition">Position</label>
+              <input type="text" id="memberPosition" class="form-control" required>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="memberBio">Bio</label>
+            <textarea id="memberBio" class="form-control" required></textarea>
+          </div>
+          
+          <div class="form-group">
+            <label for="memberImage">Image URL</label>
+            <input type="text" id="memberImage" class="form-control" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="memberLinkedIn">LinkedIn URL (optional)</label>
+            <input type="text" id="memberLinkedIn" class="form-control">
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary close-modal">Cancel</button>
+        <button class="btn btn-primary" id="addTeamMemberSubmit">Add Member</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Add Blog Modal -->
+  <div class="modal" id="addBlogModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Add New Blog Post</h3>
+        <button class="close-modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <form id="addBlogForm">
+          <div class="form-group">
+            <label for="blogTitle">Title</label>
+            <input type="text" id="blogTitle" class="form-control" required>
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label for="blogAuthor">Author</label>
+              <input type="text" id="blogAuthor" class="form-control" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="blogDate">Date</label>
+              <input type="date" id="blogDate" class="form-control" required>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="blogImage">Featured Image URL</label>
+            <input type="text" id="blogImage" class="form-control" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="blogExcerpt">Excerpt</label>
+            <textarea id="blogExcerpt" class="form-control" required></textarea>
+          </div>
+          
+          <div class="form-group">
+            <label for="blogContent">Content</label>
+            <textarea id="blogContent" class="form-control" required></textarea>
+          </div>
+          
+          <div class="form-group">
+            <label for="blogTags">Tags (comma separated)</label>
+            <input type="text" id="blogTags" class="form-control">
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary close-modal">Cancel</button>
+        <button class="btn btn-primary" id="addBlogSubmit">Publish Post</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Add Training Modal -->
+  <div class="modal" id="addTrainingModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Add Training Program</h3>
+        <button class="close-modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <form id="addTrainingForm">
+          <div class="form-group">
+            <label for="trainingTitle">Title</label>
+            <input type="text" id="trainingTitle" class="form-control" required>
+          </div>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label for="trainingStartDate">Start Date</label>
+              <input type="date" id="trainingStartDate" class="form-control" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="trainingEndDate">End Date</label>
+              <input type="date" id="trainingEndDate" class="form-control" required>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="trainingLocation">Location</label>
+            <input type="text" id="trainingLocation" class="form-control" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="trainingPrice">Price (KES)</label>
+            <input type="number" id="trainingPrice" class="form-control" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="trainingImage">Image URL</label>
+            <input type="text" id="trainingImage" class="form-control" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="trainingDescription">Description</label>
+            <textarea id="trainingDescription" class="form-control" required></textarea>
+          </div>
+          
+          <div class="form-group">
+            <label for="trainingResults">Expected Results (one per line)</label>
+            <textarea id="trainingResults" class="form-control" required></textarea>
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary close-modal">Cancel</button>
+        <button class="btn btn-primary" id="addTrainingSubmit">Add Training</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Add Job Modal -->
+  <div class="modal" id="addJobModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Add Job Opening</h3>
+        <button class="close-modal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <form id="addJobForm">
+          <div class="form-group">
+            <label for="jobTitle">Job Title</label>
+            <input type="text" id="jobTitle" class="form-control" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="jobLocation">Location</label>
+            <input type="text" id="jobLocation" class="form-control" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="jobType">Job Type</label>
+            <select id="jobType" class="form-control" required>
+              <option value="Full-time">Full-time</option>
+              <option value="Part-time">Part-time</option>
+              <option value="Contract">Contract</option>
+              <option value="Internship">Internship</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="jobDescription">Job Description</label>
+            <textarea id="jobDescription" class="form-control" required></textarea>
+          </div>
+          
+          <div class="form-group">
+            <label for="jobRequirements">Requirements (one per line)</label>
+            <textarea id="jobRequirements" class="form-control" required></textarea>
+          </div>
+          
+          <div class="form-group">
+            <label for="jobDeadline">Application Deadline</label>
+            <input type="date" id="jobDeadline" class="form-control" required>
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary close-modal">Cancel</button>
+        <button class="btn btn-primary" id="addJobSubmit">Post Job</button>
+      </div>
+    </div>
+  </div>
+<script>
+// ==================== INITIALIZATION ====================
+console.log("Spectra Geosystems - Application Initialized");
+
+// Data storage
+let websiteData = {
+  projects: [],
+  team: [],
+  blogs: [],
+  trainings: [],
+  careers: [],
+  services: []
+};
+
+// ==================== PAGE NAVIGATION ====================
+
+
+function initializePage() {
+  // Load page from URL hash or default to home
+  const hash = window.location.hash.substring(1);
+  const initialPage = getValidPageId(hash || 'home');
+  showPage(initialPage);
+  
+  // Handle browser back/forward buttons
+  window.addEventListener('popstate', handleBrowserNavigation);
+}
+
+function getValidPageId(pageId) {
+  const validPages = [
+    'home', 'services', 'projects', 
+    'team', 'blogs', 'trainings', 
+    'careers', 'contact'
+  ];
+  return validPages.includes(pageId) ? pageId : 'home';
+}
+
+function setupTabNavigation() {
+  document.querySelectorAll('.nav-link').forEach(link => {
+    link.addEventListener('click', function(e) {
+      e.preventDefault();
+      const pageId = getValidPageId(this.getAttribute('data-page'));
+      
+      // Update URL without reloading
+      history.pushState({ pageId }, '', `#${pageId}`);
+      showPage(pageId);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  });
+}
+
+function handleBrowserNavigation() {
+  const pageId = getValidPageId(window.location.hash.substring(1) || 'home');
+  showPage(pageId);
+}
+
+function showPage(pageId) {
+  // Hide all sections
+  document.querySelectorAll('.page-section').forEach(section => {
+    section.classList.remove('active');
+  });
+
+  // Update active tab styling
+  document.querySelectorAll('.nav-link').forEach(link => {
+    link.classList.remove('active');
+    if (link.getAttribute('data-page') === pageId) {
+      link.classList.add('active');
+    }
+  });
+
+  // Show target section
+  const targetSection = document.getElementById(pageId);
+  if (targetSection) {
+    targetSection.classList.add('active');
+  }
+}
+document.addEventListener('DOMContentLoaded', function() {
+  initializePage();
+  setupTabNavigation();
+  loadWebsiteData();
+  setupFormSubmission();
+  setupModalHandlers();
+  setupMobileMenu();
+  
+  // Add this to ensure the home page is shown if no hash is present
+  if (!window.location.hash) {
+    showPage('home');
+  }
+});
+
+
+// ==================== CONTACT FORM ====================
+function setupFormSubmission() {
+  const contactForm = document.getElementById('contactForm');
+  if (contactForm) {
+    contactForm.addEventListener('submit', handleContactSubmit);
+  }
+}
+
+function validateContactForm() {
+  const email = document.getElementById('email').value.trim();
+  const phone = document.getElementById('phone').value.trim();
+  
+  if (!email && !phone) {
+    showAlert('Please provide either email or phone number', 'error');
+    return false;
+  }
+  
+  if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    showAlert('Please enter a valid email address', 'error');
+    return false;
+  }
+  
+  // Validate phone number format (basic validation)
+  if (phone && !/^[\+]?[0-9\s\-\(\)]{10,}$/.test(phone)) {
+    showAlert('Please enter a valid phone number', 'error');
+    return false;
+  }
+  
+  return true;
+}
+
+async function handleContactSubmit(e) {
+  e.preventDefault();
+  
+  // Form validation
+  if (!validateContactForm()) return;
+
+  const submitBtn = e.target.querySelector('button[type="submit"]');
+  const originalText = submitBtn.textContent;
+  submitBtn.disabled = true;
+  submitBtn.textContent = 'Sending...';
+
+  try {
+    // Using Formspree as requested
+    const formData = new FormData(e.target);
+    
+    const response = await fetch(e.target.action, {
+      method: 'POST',
+      body: formData,
+      headers: {
+        'Accept': 'application/json'
+      }
+    });
+
+    if (response.ok) {
+      showAlert('Message sent successfully!', 'success');
+      e.target.reset();
+    } else {
+      const errorData = await response.json();
+      if (errorData.errors) {
+        showAlert(errorData.errors.map(error => error.message).join(', '), 'error');
+      } else {
+        showAlert('Failed to send message. Please try again.', 'error');
+      }
+    }
+  } catch (error) {
+    console.error('Error:', error);
+    showAlert('Network error - please try again later', 'error');
+  } finally {
+    submitBtn.disabled = false;
+    submitBtn.textContent = originalText;
+  }
+}
+
+// ==================== DATA MANAGEMENT ====================
+function loadWebsiteData() {
+  const savedData = localStorage.getItem('spectraWebsiteData');
+  
+  if (savedData) {
+    try {
+      websiteData = JSON.parse(savedData);
+      console.log("Loaded data from localStorage:", websiteData);
+      
+      // Check if blogs data is missing or empty
+      if (!websiteData.blogs || websiteData.blogs.length === 0) {
+        console.log("Blogs data is missing or empty, loading default data");
+        loadDefaultData();
+      }
+    } catch (e) {
+      console.error("Error parsing saved data:", e);
+      loadDefaultData();
+    }
+  } else {
+    // Load default data if none exists
+    console.log("No saved data, loading default data");
+    loadDefaultData();
+  }
+  
+  // Render all dynamic content
+  renderProjects();
+  renderTeam();
+  renderBlogs();
+  renderTrainings();
+  renderCareers();
+}
+function loadDefaultData() {
+  console.log("Loading default data...");
+  
+  // Default projects - EMPTY for now
+  websiteData.projects = [];
+
+  // Default team - Only show Bonface Koome
+  websiteData.team = [
+    {
+      name: "Bonface Koome",
+      position: "Head Land and Engineering Surveyor",
+      bio: "Professional surveyor well experienced in land management and geospatial solutions. Specializes in cadastral surveys, sectional properties surveys, and setting out works. Highly skilled in engineering surveys, land subdivision, and GIS applications. Bonface leads our team with expertise in modern surveying technologies and methodologies.",
+      image: "images/bonface-koome.jpg",
+      linkedin: "https://www.linkedin.com/in/bonface-koome-856a91296"
+    }
+  ];
+
+  // Default blogs - MAKE SURE THIS IS INCLUDED
+  
+websiteData.blogs = [
+  {
+    id: "hydrographic-surveys",
+    title: "Understanding Hydrographic Surveys",
+     image: "images/hydro.jpg",
+   content: `
+     <p>Hydrographic surveys are essential for mapping and understanding the underwater environments of rivers, lakes, and oceans. These surveys provide valuable data for engineering, navigation, environmental protection, and water resource management. They involve the scientific collection of data related to the depth, shape, and features of a water body's floor, as well as the movement of water within it.</p>
+      
+      <p>Hydrographic surveys typically focus on:</p>
+      <ul>
+        <li><strong>Bathymetry</strong> (water depth)</li>
+        <li><strong>Sediment deposits</strong></li>
+        <li><strong>Flow velocity</strong></li>
+        <li><strong>Channel geometry</strong></li>
+        <li><strong>Underwater obstacles or infrastructure</strong></li>
+      </ul>
+      
+      <p>The results are used to produce accurate maps, models, and technical reports that support informed decision-making. As climate change, urbanization, and sedimentation increasingly affect rivers, lakes, and coastal and oceanic areas, regular monitoring becomes crucial to understanding and managing these dynamic environments. Hydrographic surveys contribute by enabling safe navigation, supporting flood and coastal risk assessments, and supplying vital data for the design and maintenance of bridges, ports, dams, offshore structures, and water intake systems.</p>
+      
+      <img src="images/hydro2.jpg" alt="Hydrographic Survey Equipment" style="max-width: 100%; height: auto; border-radius: 8px; margin: 1.5rem 0; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+      <h3>Applications of Hydrographic Survey Data</h3>
+      <p>Hydrographic survey data is used in many areas, including:</p>
+      <ul>
+        <li><strong>Engineering design</strong> of bridges, harbors, jetties, pipelines, and dams</li>
+        <li><strong>Dredging operations</strong> and sediment volume estimation</li>
+        <li><strong>Navigation safety</strong> through updated bathymetric charts</li>
+        <li><strong>Flood risk modeling</strong> and river channel monitoring</li>
+        <li><strong>Hydropower and water intake planning</strong></li>
+        <li><strong>Aquatic habitat assessment</strong> and environmental studies</li>
+        <li><strong>Coastal zone management</strong> and shoreline erosion control</li>
+      </ul>
+      
+      <h3>How Data Is Collected</h3>
+      <p>To collect data, hydrographic surveyors use a variety of specialized instruments that are either mounted on a boat or deployed along the shoreline. Echo sounders are the primary tools used for depth measurement. Single beam echo sounders collect depth data along a narrow vertical line beneath the vessel, while multibeam echo sounders emit an array of sound waves that measure a wider swath of the water body's floor.</p>
+      
+      <p>These measurements are synchronized with highly accurate positioning systems such as GNSS receivers, often enhanced with Real-Time Kinematic (RTK) correction to provide centimeter-level accuracy. Instruments like Acoustic Doppler Current Profilers (ADCPs) are used to measure the speed and direction of water currents at various depths, which is especially valuable in riverine environments where flow behavior influences infrastructure design and flood prediction. Some surveyors may also employ side-scan sonar, which creates visual images of the river or lakebed, making it easier to detect submerged structures, debris, or irregular formations.</p>
+      
+      <h3>Processing the Data</h3>
+      
+      <p>Once the data is collected, it goes through a detailed processing workflow that includes cleaning noise and outliers, correcting for sound velocity variations, and adjusting depths to a standard water level or vertical datum. After these corrections, the data is georeferenced using GNSS coordinates and transformed into surfaces like digital terrain models, TINs, or bathymetric contours for analysis in GIS or 3D modeling software.</p>
+      
+      <p>A variety of software tools are used throughout the hydrographic data processing workflow, including HYPACK for planning, acquisition, and single beam processing, Qimera for efficient multibeam processing, and Caris HIPS for high-resolution post-processing.</p>
+     <div style="width: 100%; overflow: hidden; margin: 2rem 0;">
+  <img src="images/hydro3.jpg" alt="Hydrographic Survey Equipment" style="width: 200%; max-width: none; height: auto; border-radius: 8px; box-shadow: 0 8px 25px rgba(0,0,0,0.2); margin-left: -50%;">
+</div>
+      <h3>Best Practices</h3>
+      <p>Conducting a successful hydrographic survey requires close attention to detail during both data collection and processing. Equipment such as echo sounders and GNSS receivers must be carefully calibrated to prevent systematic errors, while positioning systems need a strong satellite lock and stable correction signals to maintain spatial accuracy.</p>
+      
+      <p>Environmental factors like wind, waves, and turbidity can affect sonar performance, so surveyors must plan carefully and collect overlapping passes to ensure full coverage and data redundancy. Regular sound velocity profiling is essential to account for acoustic variability in different water conditions. Thorough metadata covering time, location, water levels, equipment settings, and weather must be recorded to support data validation and interpretation.</p>
+      
+      <h3>Outputs</h3>
+      <p>The final outputs from a hydrographic survey are tailored to the project's objectives and may include:</p>
+      <ul>
+        <li><strong>Bathymetric maps</strong> showing water depths and underwater features</li>
+        <li><strong>3D digital models</strong> of the river, lake, or ocean floor</li>
+        <li><strong>Cross-section and longitudinal profiles</strong> used for engineering and hydraulic analysis</li>
+        <li><strong>Current and flow maps</strong> from ADCP data</li>
+        <li><strong>Sediment volume calculations</strong> for dredging or reservoir capacity studies</li>
+        <li><strong>GIS-ready data layers</strong> for spatial analysis and integration</li>
+      </ul>
+      
+      <h3>Conclusion</h3>
+      <p>Hydrographic surveys provide the foundational data needed to manage, protect, and utilize water resources effectively. As water systems become increasingly strained by climate variability, population growth, and environmental degradation, the role of hydrography becomes even more crucial. Through the use of advanced technology, specialized software, and skilled interpretation, these surveys enable better planning, safer infrastructure, and more sustainable development all by revealing the secrets hidden beneath the water's surface.</p>
+     </div>
+    `
+  },
+   {
+  id: "digital-engineering-survey",
+  title: "Revolutionizing Construction with Digital Engineering Survey",
+  image: "images/digital-survey.jpg",
+  content: `
+    <p>Civil engineers, project managers, land developers, architects, and construction firms have all suffered the consequences of erroneous surveying or no surveying. From busted schedules to blown budgets, outdated or error-prone surveying methods can ripple through an entire project. But the good news? Modern surveying tools like Robotic Total Stations, SLAM+GNSS technology, Digital levels, laser levels and Laser distance meters are revolutionizing the construction industry. Over the next few weeks, we're sharing how these innovations are helping us deliver smarter, faster, and more reliable results in the field.</p>
+     content: "<img src='images/robot.jpg' alt='Robotic Total Station' style='max-width:100%; height:auto; border-radius:8px; margin:1.5rem 0; box-shadow:0 5px 15px rgba(0,0,0,0.1);'>"
+<h3>Robotic Total Stations</h3>
+    <p>A Robotic Total Station is a cutting-edge surveying instrument that combines precision motors, intelligent tracking systems, and advanced software for unmatched accuracy and efficiency. It is capable of precisely measuring angles and distances with angular accuracies as fine as 0.5-5 arc-seconds and distance precision within 1-2 mm, Robotic total stations minimize human error and fatigue through remote operation, allowing a single surveyor to control the instrument and collect data from a safe distance.</p>
+    
+   <img src="images/slam.jpg" alt="SLAM+GNSS Technology" style="max-width: 100%; height: auto; border-radius: 8px; margin: 1.5rem 0; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+    <h3>SLAM+GNSS Technology (Simultaneous Localization and Mapping)</h3>
+    <p>SLAM +GNSS technology integrates GNSS RTK, laser scanning, and visual SLAM technologies to achieve precise 3D mapping by fusing real-time kinematic positioning, LiDAR, and visual data for accurate georeferenced point cloud generation, even in areas with weak or no GNSS signals.</p>
+    
+    <img src="images/dlevel.jpg" alt="Digital Level" style="max-width: 100%; height: auto; border-radius: 8px; margin: 1.5rem 0; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+    <h3>Digital Levels</h3>
+    <p>Digital levels are revolutionizing infrastructure projects encompassing roads, bridges, tunnels, dams, pipelines, and railways by providing sub-millimeter elevation accuracy through automated barcode readings, slashing survey time by up to 40% for tasks like grading, alignment, and deformation monitoring.</p>
+    
+    <img src="images/lslevel.jpg" alt="Laser Level" style="max-width: 100%; height: auto; border-radius: 8px; margin: 1.5rem 0; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+    <p>Laser levels are revolutionizing surveying across infrastructure projects such as buildings, roads, bridges, tunnels, dams, and pipelines. They deliver sub-millimeter accuracy and project precise 360-degree planes or fixed lines for rapid leveling, alignment, and grading.</p>
+    
+    <img src="images/ldm.jpg" alt="Laser Distance Meter" style="max-width: 100%; height: auto; border-radius: 8px; margin: 1.5rem 0; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+    <p>Laser distance meters are vital tools that leverage the time-of-flight principle to deliver precise measurements with ease. They emit laser pulses that reflect off a solid surface, with an internal processor calculating the distance based on the time taken for the reflection to return, achieving accuracies within ±1.5 mm for ranges up to 60 meters.</p>
+    
+    <p>With features like tilt sensors for inaccessible heights and Bluetooth for data integration, these tools enhance productivity, enable solo operation, and ensure reliable results in challenging conditions, making them indispensable across these diverse fields.</p>
+  `
+}
+  ];
+
+  // Save the default data
+  saveWebsiteData();
+  console.log("Default data loaded:", websiteData);
+}
+// ==================== CLEAR LOCALSTORAGE ====================
+function clearLocalStorage() {
+  localStorage.removeItem('spectraWebsiteData');
+  console.log('LocalStorage cleared. Refreshing page...');
+  location.reload();
+}
+
+
+// ==================== RENDER FUNCTIONS ====================
+function renderProjects() {
+  const container = document.getElementById('projectsContainer');
+  if (!container) return;
+
+  container.innerHTML = `
+    <div style="grid-column: 1 / -1; text-align: center; padding: 3rem;">
+      <h3 style="color: var(--primary); margin-bottom: 1rem;">Projects Being Updated</h3>
+      <p>Our project portfolio is currently being updated with our latest work. Check back soon to see our completed projects.</p>
+    </div>
+  `;
+}
+
+function renderTeam() {
+  const container = document.getElementById('teamContainer');
+  if (!container || !websiteData.team) return;
+
+  container.innerHTML = websiteData.team.map(member => `
+    <div class="team-card">
+      <img src="${member.image}" alt="${member.name}" class="team-img" onerror="this.style.backgroundColor='var(--primary-light)'">
+      <h3>${member.name}</h3>
+      <span class="position">${member.position}</span>
+      <p>${member.bio}</p>
+      <div class="social-links">
+        <a href="${member.linkedin}" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:bonfacekoome75@gmail.com"><i class="fas fa-envelope"></i></a>
+        <a href="tel:+254710649981"><i class="fas fa-phone"></i></a>
+      </div>
+    </div>
+  `).join('');
+}
+
+function renderBlogs() {
+  console.log("Rendering blogs...");
+  console.log("Blog data:", websiteData.blogs);
+  
+  const container = document.getElementById("blogsContainer");
+  if (!container) {
+    console.error("Blogs container not found!");
+    return;
+  }
+
+  if (!websiteData.blogs || websiteData.blogs.length === 0) {
+    console.log("No blog data available");
+    container.innerHTML = `
+      <div style="grid-column: 1 / -1; text-align: center; padding: 3rem;">
+        <h3 style="color: var(--primary); margin-bottom: 1rem;">Currently No Blog Posts</h3>
+        <p>Check back later for our latest articles and resources.</p>
+      </div>
+    `;
+    return;
+  }
+
+  console.log("Rendering", websiteData.blogs.length, "blogs");
+  
+  container.innerHTML = websiteData.blogs.map(blog => `
+    <div class="blog-card">
+      <div class="blog-img-container">
+        <img src="${blog.image}" alt="${blog.title}" class="blog-img" onerror="this.src='https://placehold.co/600x400?text=Blog+Image'">
+      </div>
+      <div class="blog-content">
+        <h3>${blog.title}</h3>
+        ${blog.date ? `<span class="blog-date">${blog.date}</span>` : ''}
+        
+        <!-- Show only the first 3-4 lines of content -->
+        <p class="blog-excerpt">
+          ${getFirstParagraph(blog.content) || 'Read our latest insights on surveying techniques and technologies.'}
+        </p>
+        
+        <a href="#" class="blog-btn" onclick="openBlog('${blog.id}'); return false;">Read More</a>
+      </div>
+    </div>
+  `).join("");
+}
+// Helper function to extract first paragraph from HTML content
+function getFirstParagraph(htmlContent) {
+  if (!htmlContent) return '';
+  
+  // Create a temporary element to parse HTML
+  const tempDiv = document.createElement('div');
+  tempDiv.innerHTML = htmlContent;
+  
+  // Get the first paragraph or use the text content
+  const firstParagraph = tempDiv.querySelector('p');
+  if (firstParagraph) {
+    // Return just the text content (no HTML tags)
+    return firstParagraph.textContent.substring(0, 200) + '...';
+  }
+  
+  // If no paragraph tags, return first 200 characters of text
+  return tempDiv.textContent.substring(0, 200) + '...';
+}
+
+function openBlog(blogId) {
+  const blog = websiteData.blogs.find(b => b.id === blogId);
+  const container = document.getElementById("blogsContainer");
+  if (!blog || !container) return;
+
+  // Create a full blog viewer with all content
+  container.innerHTML = `
+    <div class="blog-viewer">
+      <button class="btn btn-outline" onclick="renderBlogs()" style="margin-bottom: 2rem;">
+        <i class="fas fa-arrow-left"></i> Back to All Articles
+      </button>
+      
+      <div class="blog-viewer-content">
+        <!-- Cover Image -->
+        <div class="blog-viewer-img">
+          <img src="${blog.image}" alt="${blog.title}" onerror="this.src='https://placehold.co/800x400?text=Blog+Image'">
+        </div>
+        
+        <!-- Blog Heading -->
+        <h2>${blog.title}</h2>
+        
+        <!-- Full blog content -->
+        <div class="blog-full-content">
+          ${blog.content || 'Content not available for this blog post.'}
+        </div>
+        
+        <!-- Call to action at the end -->
+        <div style="text-align: center; margin-top: 3rem; padding-top: 2rem; border-top: 1px solid #eee;">
+          <p>Need professional surveying services?</p>
+          <a href="#contact" class="btn btn-primary nav-link" data-page="contact">
+            Contact Us Today
+          </a>
+        </div>
+      </div>
+    </div>
+  `;
+  
+  // Scroll to the top of the blogs section
+  container.scrollIntoView({ behavior: 'smooth' });
+}
+
+
+function renderTrainings() {
+  const container = document.getElementById('trainingsContainer');
+  if (!container) return;
+
+  container.innerHTML = `
+    <div style="grid-column: 1 / -1; text-align: center; padding: 3rem;">
+      <h3 style="color: var(--primary); margin-bottom: 1rem;">Currently No Trainings Scheduled</h3>
+      <p>We are not currently offering any training programs. Check back later for upcoming training opportunities or contact us for customized training options.</p>
+    </div>
+  `;
+}
+
+function renderCareers() {
+  const container = document.getElementById('careersContainer');
+  if (!container || !websiteData.careers) return;
+
+  container.innerHTML = websiteData.careers.map(job => `
+    <div class="careers-icon">
+      <i class="fas fa-briefcase"></i>
+    </div>
+    <p class="careers-description">${job.description}</p>
+  `).join('');
+}
+
+// ==================== SERVICE PREFILL ====================
+window.prefillService = function(service) {
+  const select = document.getElementById('service');
+  if (select) {
+    select.value = service;
+    showPage('contact');
+    
+    // Focus on message field after a short delay
+    setTimeout(() => {
+      const messageField = document.getElementById('message');
+      if (messageField) {
+        messageField.focus();
+      }
+    }, 100);
+  }
+};
+
+// ==================== ALERT SYSTEM ====================
+function showAlert(message, type) {
+  // Remove any existing alerts first
+  const existingAlerts = document.querySelectorAll('.alert');
+  existingAlerts.forEach(alert => alert.remove());
+  
+  const alertDiv = document.createElement('div');
+  alertDiv.className = `alert alert-${type}`;
+  alertDiv.textContent = message;
+  alertDiv.style.cssText = `
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 12px 16px;
+    border-radius: 4px;
+    font-weight: 500;
+    z-index: 10000;
+    max-width: 300px;
+  `;
+  
+  if (type === 'success') {
+    alertDiv.style.backgroundColor = '#d4edda';
+    alertDiv.style.color = '#155724';
+    alertDiv.style.border = '1px solid #c3e6cb';
+  } else {
+    alertDiv.style.backgroundColor = '#f8d7da';
+    alertDiv.style.color = '#721c24';
+    alertDiv.style.border = '1px solid #f5c6cb';
+  }
+  
+  document.body.appendChild(alertDiv);
+  
+  // Remove alert after 5 seconds
+  setTimeout(() => {
+    if (alertDiv.parentNode) {
+      alertDiv.remove();
+    }
+  }, 5000);
+}
+
+// ==================== SAVE DATA FUNCTION ====================
+function saveWebsiteData() {
+  localStorage.setItem('spectraWebsiteData', JSON.stringify(websiteData));
+}
+
+// ==================== MODAL HANDLERS ====================
+function setupModalHandlers() {
+  // Close modal buttons
+  document.querySelectorAll('.close-modal').forEach(button => {
+    button.addEventListener('click', function() {
+      this.closest('.modal').style.display = 'none';
+    });
+  });
+  
+  // Click outside modal to close
+  window.addEventListener('click', function(event) {
+    if (event.target.classList.contains('modal')) {
+      event.target.style.display = 'none';
+    }
+  });
+}
+
+// ==================== MOBILE MENU ====================
+function setupMobileMenu() {
+  const menuToggle = document.querySelector('.menu-toggle');
+  const nav = document.querySelector('nav');
+  const overlay = document.querySelector('.overlay');
+  
+  if (!menuToggle || !nav || !overlay) return;
+  
+  function toggleMenu() {
+    nav.classList.toggle('active');
+    overlay.classList.toggle('active');
+    document.body.style.overflow = nav.classList.contains('active') ? 'hidden' : '';
+  }
+  
+  menuToggle.addEventListener('click', toggleMenu);
+  overlay.addEventListener('click', toggleMenu);
+  
+  // Close menu when clicking on nav links
+  document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', () => {
+      if (nav.classList.contains('active')) {
+        toggleMenu();
+      }
+    });
+  });
+}
+</script>
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <p><i class="fas fa-phone"></i> <a href="tel:+254710649981">+254 710 649981</a></p>
+        <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/254710649981" target="_blank">+254 710 649981</a></p>
+        <p><i class="fas fa-envelope"></i> <a href="mailto:bonfacekoome75@gmail.com">bonfacekoome75@gmail.com</a></p>
+        <p><i class="fas fa-map-marker-alt"></i> Flamingo Towers, off Mara Road Upperhill, Nairobi</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <p><a href="#" class="nav-link" data-page="services">Services</a></p>
+        <p><a href="#" class="nav-link" data-page="projects">Projects</a></p>
+        <p><a href="#" class="nav-link" data-page="contact">Contact</a></p>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>&copy; 2025 Spectra Geosystems. All rights reserved.</p>
+    </div>
+  </div>
+
+
+</footer>
+
+  </button>
+</div>
+</body>
+</html>
